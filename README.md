@@ -1,16 +1,26 @@
-## Hi there 👋
+# 👋 I'm Hande | Founder @DEHANIC
 
-<!--
-**Dehanic/Dehanic** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> **"Precision in Code. Excellence in Logic."**
 
-Here are some ideas to get you started:
+Senior Software Architect based in **Behind the Source Code**. I specialize in turning complex architectural puzzles into scalable, clean, and high-performance digital ecosystems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 What I'm Building
+- 🏗️ **Leading DEHANIC:** Designing high-stakes software solutions for global markets.
+- ✍️ **Writing:** Deep-diving into Technical Debt and Engineering Discipline on Medium.
+- ⚡ **Philosophy:** I believe that "Simple is harder than complex."
+
+### 🛠️ Tech Stack & Toolbox
+- **Core:** TypeScript, JavaScript (ES6+), HTML5, CSS3
+- **Frameworks:** React, Next.js, Node.js
+- **Expertise:** Scalable Architectures, Clean Code, Performance Optimization
+
+---
+
+### 📫 Connect with me
+- **Medium:** [https://medium.com/@dehanic.io]
+- **Twitter:** [https://x.com/dehanic_io]
+- **Email:** `dehanic.io@gmail.com`
+
+*"Writing code is easy; engineering a sustainable system is an art."*
